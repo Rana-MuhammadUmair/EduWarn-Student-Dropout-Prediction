@@ -1,0 +1,179 @@
+{
+  "0": {
+    "selected": "XGBoost hazard",
+    "cv_log_loss": {
+      "Logistic hazard": 0.11176046338238621,
+      "XGBoost hazard": 0.11120536923408508
+    },
+    "n_test": 10232,
+    "c_index": 0.6321368800500664,
+    "integrated_brier": 0.1586858630180359,
+    "integrated_brier_reference": 0.16895598807369314,
+    "horizons": [
+      {
+        "day": 28,
+        "observed_retained": 0.8886825645035183,
+        "predicted_retained": 0.9528378844261169,
+        "auc": 0.6823014683795686
+      },
+      {
+        "day": 56,
+        "observed_retained": 0.8560398749022674,
+        "predicted_retained": 0.9130296111106873,
+        "auc": 0.6752584694768806
+      },
+      {
+        "day": 84,
+        "observed_retained": 0.8260359655981235,
+        "predicted_retained": 0.8866387605667114,
+        "auc": 0.667945556400453
+      },
+      {
+        "day": 112,
+        "observed_retained": 0.8017982799061767,
+        "predicted_retained": 0.8610882759094238,
+        "auc": 0.6681355585431459
+      },
+      {
+        "day": 140,
+        "observed_retained": 0.7813721657544956,
+        "predicted_retained": 0.8399897813796997,
+        "auc": 0.6601900271263639
+      },
+      {
+        "day": 168,
+        "observed_retained": 0.7518569194683347,
+        "predicted_retained": 0.8203865885734558,
+        "auc": 0.6541294426471291
+      },
+      {
+        "day": 196,
+        "observed_retained": 0.7384675527756059,
+        "predicted_retained": 0.8058366179466248,
+        "auc": 0.6510369312224578
+      },
+      {
+        "day": 224,
+        "observed_retained": 0.7309421422986708,
+        "predicted_retained": 0.7912532091140747,
+        "auc": 0.6485777564272832
+      },
+      {
+        "day": 252,
+        "observed_retained": 0.7247849882720876,
+        "predicted_retained": 0.7864904999732971,
+        "auc": 0.6471094870504193
+      }
+    ]
+  },
+  "30": {
+    "selected": "XGBoost hazard",
+    "cv_log_loss": {
+      "Logistic hazard": 0.10027004592148175,
+      "XGBoost hazard": 0.09903907775878906
+    },
+    "n_test": 9198,
+    "c_index": 0.6603079280064361,
+    "integrated_brier": 0.1015317291021347,
+    "integrated_brier_reference": 0.1077672266292025,
+    "horizons": [
+      {
+        "day": 58,
+        "observed_retained": 0.9628180039138943,
+        "predicted_retained": 0.9634486436843872,
+        "auc": 0.727881814027692
+      },
+      {
+        "day": 86,
+        "observed_retained": 0.9298760600130463,
+        "predicted_retained": 0.9389985203742981,
+        "auc": 0.7046280510850266
+      },
+      {
+        "day": 114,
+        "observed_retained": 0.9022613611654707,
+        "predicted_retained": 0.9150696396827698,
+        "auc": 0.6948503250522295
+      },
+      {
+        "day": 142,
+        "observed_retained": 0.8795390302239617,
+        "predicted_retained": 0.8934345841407776,
+        "auc": 0.6850799667994985
+      },
+      {
+        "day": 170,
+        "observed_retained": 0.8458360513155034,
+        "predicted_retained": 0.874203085899353,
+        "auc": 0.6760425995554765
+      },
+      {
+        "day": 198,
+        "observed_retained": 0.8317025440313112,
+        "predicted_retained": 0.8589758276939392,
+        "auc": 0.672890172434176
+      },
+      {
+        "day": 226,
+        "observed_retained": 0.8239834746684062,
+        "predicted_retained": 0.8433980941772461,
+        "auc": 0.671354302112865
+      },
+      {
+        "day": 254,
+        "observed_retained": 0.817351598173516,
+        "predicted_retained": 0.8389410972595215,
+        "auc": 0.6706713807496928
+      }
+    ]
+  },
+  "90": {
+    "selected": "XGBoost hazard",
+    "cv_log_loss": {
+      "Logistic hazard": 0.08718119882132976,
+      "XGBoost hazard": 0.0839830959836642
+    },
+    "n_test": 8532,
+    "c_index": 0.6696312986879698,
+    "integrated_brier": 0.07512082904577255,
+    "integrated_brier_reference": 0.07807991790972403,
+    "horizons": [
+      {
+        "day": 118,
+        "observed_retained": 0.9683544303797469,
+        "predicted_retained": 0.9720770716667175,
+        "auc": 0.703293301774299
+      },
+      {
+        "day": 146,
+        "observed_retained": 0.943975621190811,
+        "predicted_retained": 0.947646975517273,
+        "auc": 0.6863166305263737
+      },
+      {
+        "day": 174,
+        "observed_retained": 0.9072902015939991,
+        "predicted_retained": 0.9266424179077148,
+        "auc": 0.6832785383817528
+      },
+      {
+        "day": 202,
+        "observed_retained": 0.8946319737458978,
+        "predicted_retained": 0.9115124940872192,
+        "auc": 0.6801714410541313
+      },
+      {
+        "day": 230,
+        "observed_retained": 0.8861931551804969,
+        "predicted_retained": 0.8957343697547913,
+        "auc": 0.6768967699851711
+      },
+      {
+        "day": 258,
+        "observed_retained": 0.8813877168307548,
+        "predicted_retained": 0.8937391042709351,
+        "auc": 0.6788588796148347
+      }
+    ]
+  }
+}

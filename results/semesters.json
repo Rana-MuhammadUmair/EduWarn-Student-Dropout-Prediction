@@ -1,0 +1,1684 @@
+{
+  "own_data": false,
+  "students": 53516,
+  "records": 273759,
+  "outcomes": {
+    "Graduate": 28487,
+    "Dropout": 21372,
+    "Enrolled": 3657
+  },
+  "stages": [
+    {
+      "semester": 0,
+      "selected": "XGBoost",
+      "n_train": 42812,
+      "n_test": 10704,
+      "models": [
+        {
+          "model": "Logistic Regression",
+          "cv_log_loss": 0.8534048410173772,
+          "accuracy": 0.5659566517189836,
+          "macro_precision": 0.3694637095976488,
+          "macro_recall": 0.39532486690381424,
+          "macro_f1": 0.3814657726007548,
+          "roc_auc_ovr": 0.6228579771355247,
+          "log_loss": 0.851680936662575,
+          "dropout_ece": 0.020042684067249083,
+          "recall_graduate": 0.6942786942786943,
+          "recall_dropout": 0.4916959064327485,
+          "recall_enrolled": 0.0,
+          "alert_threshold": 0.36500000000000005,
+          "alert_recall": 0.7183625730994152,
+          "alert_precision": 0.49065345901901264,
+          "alert_f1": 0.5830643630149991,
+          "dropout_auc": 0.6228028878646557,
+          "balanced_accuracy": 0.5455904334828101,
+          "balanced_macro_f1": 0.41956791215933764,
+          "balanced_recall_graduate": 0.6038961038961039,
+          "balanced_recall_dropout": 0.5412865497076024,
+          "balanced_recall_enrolled": 0.11627906976744186,
+          "weights": [
+            1.7638279632906246,
+            2.2844467782119136,
+            11.188247769193833
+          ],
+          "selected": false
+        },
+        {
+          "model": "SVM",
+          "cv_log_loss": 0.8484454939860544,
+          "accuracy": 0.578101644245142,
+          "macro_precision": 0.3765511005155471,
+          "macro_recall": 0.3947124157650473,
+          "macro_f1": 0.3776092188847417,
+          "roc_auc_ovr": 0.640961841694431,
+          "log_loss": 0.8465410848803794,
+          "dropout_ece": 0.04007276658140685,
+          "recall_graduate": 0.7911547911547911,
+          "recall_dropout": 0.3929824561403509,
+          "recall_enrolled": 0.0,
+          "alert_threshold": 0.375,
+          "alert_recall": 0.7382456140350877,
+          "alert_precision": 0.49197194076383477,
+          "alert_f1": 0.5904583723105706,
+          "dropout_auc": 0.645974863534114,
+          "balanced_accuracy": 0.5510089686098655,
+          "balanced_macro_f1": 0.4250550514143654,
+          "balanced_recall_graduate": 0.5705510705510706,
+          "balanced_recall_dropout": 0.59953216374269,
+          "balanced_recall_enrolled": 0.11491108071135431,
+          "weights": [
+            1.7638279632906246,
+            2.2844467782119136,
+            11.188247769193833
+          ],
+          "selected": false
+        },
+        {
+          "model": "Random Forest",
+          "cv_log_loss": 0.8328410497541248,
+          "accuracy": 0.6065956651718983,
+          "macro_precision": 0.3971578463505585,
+          "macro_recall": 0.42355698145171833,
+          "macro_f1": 0.40896151034956824,
+          "roc_auc_ovr": 0.6576854419147254,
+          "log_loss": 0.8294983088954963,
+          "dropout_ece": 0.02015339422053517,
+          "recall_graduate": 0.7455247455247456,
+          "recall_dropout": 0.5251461988304094,
+          "recall_enrolled": 0.0,
+          "alert_threshold": 0.36000000000000004,
+          "alert_recall": 0.7330994152046784,
+          "alert_precision": 0.4965932498811599,
+          "alert_f1": 0.5921027772529757,
+          "dropout_auc": 0.6671832586079707,
+          "balanced_accuracy": 0.5642750373692078,
+          "balanced_macro_f1": 0.43575437374951703,
+          "balanced_recall_graduate": 0.606002106002106,
+          "balanced_recall_dropout": 0.583859649122807,
+          "balanced_recall_enrolled": 0.12448700410396717,
+          "weights": [
+            1.7090871587099212,
+            2.1819699454483135,
+            9.783573583052004
+          ],
+          "selected": false
+        },
+        {
+          "model": "XGBoost",
+          "cv_log_loss": 0.8306674361228943,
+          "accuracy": 0.6115470852017937,
+          "macro_precision": 0.40075420579566884,
+          "macro_recall": 0.4256059613954351,
+          "macro_f1": 0.41093084472873115,
+          "roc_auc_ovr": 0.6605976669705099,
+          "log_loss": 0.8248918652534485,
+          "dropout_ece": 0.009776597991530044,
+          "recall_graduate": 0.7643032643032643,
+          "recall_dropout": 0.5125146198830409,
+          "recall_enrolled": 0.0,
+          "alert_threshold": 0.34500000000000003,
+          "alert_recall": 0.735672514619883,
+          "alert_precision": 0.49473021865659905,
+          "alert_f1": 0.5916102332580888,
+          "dropout_auc": 0.6725084708452835,
+          "balanced_accuracy": 0.5562406576980568,
+          "balanced_macro_f1": 0.4415167280262244,
+          "balanced_recall_graduate": 0.624956124956125,
+          "balanced_recall_dropout": 0.5265497076023392,
+          "balanced_recall_enrolled": 0.19425444596443228,
+          "weights": [
+            1.7090871587099212,
+            2.1819699454483135,
+            9.783573583052004
+          ],
+          "selected": true
+        }
+      ],
+      "confusion": [
+        [
+          3561,
+          1568,
+          569
+        ],
+        [
+          1447,
+          2251,
+          577
+        ],
+        [
+          244,
+          345,
+          142
+        ]
+      ],
+      "fairness": [
+        {
+          "attribute": "sex",
+          "group": "Female",
+          "students": 5204,
+          "dropout_rate": 0.4046887009992314,
+          "recall": 0.7792022792022792,
+          "false_alarm_rate": 0.4948353776630084
+        },
+        {
+          "attribute": "sex",
+          "group": "Male",
+          "students": 5500,
+          "dropout_rate": 0.39436363636363636,
+          "recall": 0.6934071000461042,
+          "false_alarm_rate": 0.5040528369858901
+        },
+        {
+          "attribute": "race",
+          "group": "Asian",
+          "students": 490,
+          "dropout_rate": 0.3448979591836735,
+          "recall": 0.7159763313609467,
+          "false_alarm_rate": 0.48909657320872274
+        },
+        {
+          "attribute": "race",
+          "group": "Black",
+          "students": 227,
+          "dropout_rate": 0.5726872246696035,
+          "recall": 0.8307692307692308,
+          "false_alarm_rate": 0.711340206185567
+        },
+        {
+          "attribute": "race",
+          "group": "Hispanic",
+          "students": 512,
+          "dropout_rate": 0.423828125,
+          "recall": 0.7741935483870968,
+          "false_alarm_rate": 0.49491525423728816
+        },
+        {
+          "attribute": "race",
+          "group": "International",
+          "students": 827,
+          "dropout_rate": 0.32406287787182586,
+          "recall": 0.30597014925373134,
+          "false_alarm_rate": 0.18783542039355994
+        },
+        {
+          "attribute": "race",
+          "group": "Other/Unknown",
+          "students": 360,
+          "dropout_rate": 0.4305555555555556,
+          "recall": 0.7225806451612903,
+          "false_alarm_rate": 0.4634146341463415
+        },
+        {
+          "attribute": "race",
+          "group": "White",
+          "students": 8253,
+          "dropout_rate": 0.40215679146976857,
+          "recall": 0.766194636938837,
+          "false_alarm_rate": 0.5338467774625051
+        }
+      ]
+    },
+    {
+      "semester": 1,
+      "selected": "XGBoost",
+      "n_train": 42812,
+      "n_test": 10704,
+      "models": [
+        {
+          "model": "Logistic Regression",
+          "cv_log_loss": 0.8052214544029178,
+          "accuracy": 0.6207025411061285,
+          "macro_precision": 0.40626545944267917,
+          "macro_recall": 0.43048217048217047,
+          "macro_f1": 0.41529361005956406,
+          "roc_auc_ovr": 0.6921557549047731,
+          "log_loss": 0.8076906141764386,
+          "dropout_ece": 0.011110867903349522,
+          "recall_graduate": 0.7892242892242892,
+          "recall_dropout": 0.5022222222222222,
+          "recall_enrolled": 0.0,
+          "alert_threshold": 0.35000000000000003,
+          "alert_recall": 0.7536842105263157,
+          "alert_precision": 0.5074814931485273,
+          "alert_f1": 0.6065512048192772,
+          "dropout_auc": 0.684965420758824,
+          "balanced_accuracy": 0.5850149476831091,
+          "balanced_macro_f1": 0.4613974150317374,
+          "balanced_recall_graduate": 0.6769041769041769,
+          "balanced_recall_dropout": 0.5302923976608187,
+          "balanced_recall_enrolled": 0.18878248974008208,
+          "weights": [
+            1.7090871587099212,
+            2.1819699454483135,
+            9.783573583052004
+          ],
+          "selected": false
+        },
+        {
+          "model": "SVM",
+          "cv_log_loss": 0.7978340158203011,
+          "accuracy": 0.6371449925261584,
+          "macro_precision": 0.4183275075275099,
+          "macro_recall": 0.4426280826280826,
+          "macro_f1": 0.4274008586432501,
+          "roc_auc_ovr": 0.708059267069305,
+          "log_loss": 0.7956680568954639,
+          "dropout_ece": 0.020024029841929723,
+          "recall_graduate": 0.8034398034398035,
+          "recall_dropout": 0.5244444444444445,
+          "recall_enrolled": 0.0,
+          "alert_threshold": 0.35000000000000003,
+          "alert_recall": 0.7539181286549708,
+          "alert_precision": 0.5215210355987056,
+          "alert_f1": 0.6165471066475371,
+          "dropout_auc": 0.7052906466404514,
+          "balanced_accuracy": 0.59351644245142,
+          "balanced_macro_f1": 0.47182563304872466,
+          "balanced_recall_graduate": 0.6763776763776764,
+          "balanced_recall_dropout": 0.5487719298245614,
+          "balanced_recall_enrolled": 0.20930232558139536,
+          "weights": [
+            1.7638279632906246,
+            2.2844467782119136,
+            11.188247769193833
+          ],
+          "selected": false
+        },
+        {
+          "model": "Random Forest",
+          "cv_log_loss": 0.7847387583326458,
+          "accuracy": 0.6551756352765321,
+          "macro_precision": 0.4306764120922832,
+          "macro_recall": 0.45775470617575875,
+          "macro_f1": 0.4423697896239651,
+          "roc_auc_ovr": 0.7197039761190377,
+          "log_loss": 0.7813576561435661,
+          "dropout_ece": 0.02886654095175042,
+          "recall_graduate": 0.8027378027378027,
+          "recall_dropout": 0.5705263157894737,
+          "recall_enrolled": 0.0,
+          "alert_threshold": 0.35500000000000004,
+          "alert_recall": 0.7726315789473684,
+          "alert_precision": 0.530091478093404,
+          "alert_f1": 0.6287835522558538,
+          "dropout_auc": 0.7232827311187701,
+          "balanced_accuracy": 0.6109865470852018,
+          "balanced_macro_f1": 0.4835399337514224,
+          "balanced_recall_graduate": 0.6840996840996841,
+          "balanced_recall_dropout": 0.584093567251462,
+          "balanced_recall_enrolled": 0.19835841313269495,
+          "weights": [
+            1.7090871587099212,
+            2.1819699454483135,
+            9.783573583052004
+          ],
+          "selected": false
+        },
+        {
+          "model": "XGBoost",
+          "cv_log_loss": 0.7689725756645203,
+          "accuracy": 0.6676943198804185,
+          "macro_precision": 0.4398988443194091,
+          "macro_recall": 0.4673267799583589,
+          "macro_f1": 0.4519088158355829,
+          "roc_auc_ovr": 0.726666578204289,
+          "log_loss": 0.7675830721855164,
+          "dropout_ece": 0.02050557802814116,
+          "recall_graduate": 0.8106353106353107,
+          "recall_dropout": 0.5913450292397661,
+          "recall_enrolled": 0.0,
+          "alert_threshold": 0.33,
+          "alert_recall": 0.7826900584795322,
+          "alert_precision": 0.5316174134095965,
+          "alert_f1": 0.6331724855710096,
+          "dropout_auc": 0.7365493710425802,
+          "balanced_accuracy": 0.6369581464872944,
+          "balanced_macro_f1": 0.496509674923028,
+          "balanced_recall_graduate": 0.722007722007722,
+          "balanced_recall_dropout": 0.6046783625730994,
+          "balanced_recall_enrolled": 0.16279069767441862,
+          "weights": [
+            1.6046495042039333,
+            1.9906009353255152,
+            7.481150579104965
+          ],
+          "selected": true
+        }
+      ],
+      "confusion": [
+        [
+          4114,
+          1299,
+          285
+        ],
+        [
+          1363,
+          2585,
+          327
+        ],
+        [
+          228,
+          384,
+          119
+        ]
+      ],
+      "fairness": [
+        {
+          "attribute": "sex",
+          "group": "Female",
+          "students": 5204,
+          "dropout_rate": 0.4046887009992314,
+          "recall": 0.7958214624881291,
+          "false_alarm_rate": 0.44189799870884444
+        },
+        {
+          "attribute": "sex",
+          "group": "Male",
+          "students": 5500,
+          "dropout_rate": 0.39436363636363636,
+          "recall": 0.7699400645458737,
+          "false_alarm_rate": 0.47403182227559293
+        },
+        {
+          "attribute": "race",
+          "group": "Asian",
+          "students": 490,
+          "dropout_rate": 0.3448979591836735,
+          "recall": 0.7218934911242604,
+          "false_alarm_rate": 0.4454828660436137
+        },
+        {
+          "attribute": "race",
+          "group": "Black",
+          "students": 227,
+          "dropout_rate": 0.5726872246696035,
+          "recall": 0.8615384615384616,
+          "false_alarm_rate": 0.6082474226804123
+        },
+        {
+          "attribute": "race",
+          "group": "Hispanic",
+          "students": 512,
+          "dropout_rate": 0.423828125,
+          "recall": 0.8064516129032258,
+          "false_alarm_rate": 0.5525423728813559
+        },
+        {
+          "attribute": "race",
+          "group": "International",
+          "students": 827,
+          "dropout_rate": 0.32406287787182586,
+          "recall": 0.5410447761194029,
+          "false_alarm_rate": 0.22719141323792486
+        },
+        {
+          "attribute": "race",
+          "group": "Other/Unknown",
+          "students": 360,
+          "dropout_rate": 0.4305555555555556,
+          "recall": 0.7935483870967742,
+          "false_alarm_rate": 0.4878048780487805
+        },
+        {
+          "attribute": "race",
+          "group": "White",
+          "students": 8253,
+          "dropout_rate": 0.40215679146976857,
+          "recall": 0.799939740885809,
+          "false_alarm_rate": 0.4752736116740981
+        }
+      ]
+    },
+    {
+      "semester": 2,
+      "selected": "XGBoost",
+      "n_train": 40602,
+      "n_test": 10164,
+      "models": [
+        {
+          "model": "Logistic Regression",
+          "cv_log_loss": 0.7727234388283378,
+          "accuracy": 0.6546635182998819,
+          "macro_precision": 0.641331091637034,
+          "macro_recall": 0.4530063971493969,
+          "macro_f1": 0.445171532187701,
+          "roc_auc_ovr": 0.7264268421951995,
+          "log_loss": 0.7745527613181872,
+          "dropout_ece": 0.015122864612907188,
+          "recall_graduate": 0.8332748332748333,
+          "recall_dropout": 0.5049399198931909,
+          "recall_enrolled": 0.020804438280166437,
+          "alert_threshold": 0.33,
+          "alert_recall": 0.7471295060080106,
+          "alert_precision": 0.5041441441441441,
+          "alert_f1": 0.6020441097364174,
+          "dropout_auc": 0.7144132146075849,
+          "balanced_accuracy": 0.6293781975600158,
+          "balanced_macro_f1": 0.4963856192641008,
+          "balanced_recall_graduate": 0.7244647244647244,
+          "balanced_recall_dropout": 0.5703604806408544,
+          "balanced_recall_enrolled": 0.18446601941747573,
+          "weights": [
+            1.4984498701685105,
+            2.0141908184234807,
+            6.364668228433815
+          ],
+          "selected": false
+        },
+        {
+          "model": "SVM",
+          "cv_log_loss": 0.7687009228966554,
+          "accuracy": 0.6597796143250688,
+          "macro_precision": 0.5400590054560239,
+          "macro_recall": 0.44951741459317907,
+          "macro_f1": 0.4358241147795219,
+          "roc_auc_ovr": 0.7362790976234562,
+          "log_loss": 0.7705939768173339,
+          "dropout_ece": 0.029555061223367807,
+          "recall_graduate": 0.8520533520533521,
+          "recall_dropout": 0.49372496662216286,
+          "recall_enrolled": 0.0027739251040221915,
+          "alert_threshold": 0.33,
+          "alert_recall": 0.7540720961281709,
+          "alert_precision": 0.5060931899641578,
+          "alert_f1": 0.6056836461126005,
+          "dropout_auc": 0.7261443257884896,
+          "balanced_accuracy": 0.6227863046044865,
+          "balanced_macro_f1": 0.5000562386143292,
+          "balanced_recall_graduate": 0.7234117234117234,
+          "balanced_recall_dropout": 0.5412550066755675,
+          "balanced_recall_enrolled": 0.2510402219140083,
+          "weights": [
+            1.5875739493997807,
+            2.226094294215825,
+            8.290884787133457
+          ],
+          "selected": false
+        },
+        {
+          "model": "Random Forest",
+          "cv_log_loss": 0.756875834753912,
+          "accuracy": 0.6743408107044471,
+          "macro_precision": 0.4392968187861152,
+          "macro_recall": 0.46258456538830367,
+          "macro_f1": 0.4478155836044317,
+          "roc_auc_ovr": 0.7449452194204892,
+          "log_loss": 0.7561630591013433,
+          "dropout_ece": 0.03154121220555813,
+          "recall_graduate": 0.8483678483678484,
+          "recall_dropout": 0.5393858477970628,
+          "recall_enrolled": 0.0,
+          "alert_threshold": 0.34500000000000003,
+          "alert_recall": 0.7503337783711616,
+          "alert_precision": 0.5206596257179915,
+          "alert_f1": 0.6147451323561584,
+          "dropout_auc": 0.7413801774646406,
+          "balanced_accuracy": 0.6306572215663124,
+          "balanced_macro_f1": 0.5069816604487972,
+          "balanced_recall_graduate": 0.7235872235872236,
+          "balanced_recall_dropout": 0.559679572763685,
+          "balanced_recall_enrolled": 0.26490984743411927,
+          "weights": [
+            1.5875739493997807,
+            2.226094294215825,
+            8.290884787133457
+          ],
+          "selected": false
+        },
+        {
+          "model": "XGBoost",
+          "cv_log_loss": 0.7329686284065247,
+          "accuracy": 0.688508461235734,
+          "macro_precision": 0.6355700999461369,
+          "macro_recall": 0.4828606973421419,
+          "macro_f1": 0.4764215732799151,
+          "roc_auc_ovr": 0.7559483572614991,
+          "log_loss": 0.7349216938018799,
+          "dropout_ece": 0.024208800798294492,
+          "recall_graduate": 0.8462618462618463,
+          "recall_dropout": 0.5759679572763685,
+          "recall_enrolled": 0.026352288488210817,
+          "alert_threshold": 0.31,
+          "alert_recall": 0.7815754339118826,
+          "alert_precision": 0.527958152958153,
+          "alert_f1": 0.6302077726342986,
+          "dropout_auc": 0.7580728607141142,
+          "balanced_accuracy": 0.6618457300275482,
+          "balanced_macro_f1": 0.5231345834544577,
+          "balanced_recall_graduate": 0.7576342576342576,
+          "balanced_recall_dropout": 0.6040053404539386,
+          "balanced_recall_enrolled": 0.20527045769764216,
+          "weights": [
+            1.4984498701685105,
+            2.0141908184234807,
+            6.364668228433815
+          ],
+          "selected": true
+        }
+      ],
+      "confusion": [
+        [
+          4317,
+          1123,
+          258
+        ],
+        [
+          1200,
+          2262,
+          283
+        ],
+        [
+          210,
+          363,
+          148
+        ]
+      ],
+      "fairness": [
+        {
+          "attribute": "sex",
+          "group": "Female",
+          "students": 4954,
+          "dropout_rate": 0.375656035526847,
+          "recall": 0.7898979043524986,
+          "false_alarm_rate": 0.3947623666343356
+        },
+        {
+          "attribute": "sex",
+          "group": "Male",
+          "students": 5210,
+          "dropout_rate": 0.3616122840690979,
+          "recall": 0.7733545647558386,
+          "false_alarm_rate": 0.4197233914612147
+        },
+        {
+          "attribute": "race",
+          "group": "Asian",
+          "students": 473,
+          "dropout_rate": 0.32558139534883723,
+          "recall": 0.7142857142857143,
+          "false_alarm_rate": 0.3166144200626959
+        },
+        {
+          "attribute": "race",
+          "group": "Black",
+          "students": 209,
+          "dropout_rate": 0.5358851674641149,
+          "recall": 0.8214285714285714,
+          "false_alarm_rate": 0.5360824742268041
+        },
+        {
+          "attribute": "race",
+          "group": "Hispanic",
+          "students": 488,
+          "dropout_rate": 0.39549180327868855,
+          "recall": 0.8238341968911918,
+          "false_alarm_rate": 0.4915254237288136
+        },
+        {
+          "attribute": "race",
+          "group": "International",
+          "students": 769,
+          "dropout_rate": 0.2743823146944083,
+          "recall": 0.4549763033175355,
+          "false_alarm_rate": 0.16666666666666666
+        },
+        {
+          "attribute": "race",
+          "group": "Other/Unknown",
+          "students": 345,
+          "dropout_rate": 0.4057971014492754,
+          "recall": 0.8142857142857143,
+          "false_alarm_rate": 0.44878048780487806
+        },
+        {
+          "attribute": "race",
+          "group": "White",
+          "students": 7851,
+          "dropout_rate": 0.3723092599668832,
+          "recall": 0.8026000684228533,
+          "false_alarm_rate": 0.4316152597402597
+        }
+      ]
+    },
+    {
+      "semester": 3,
+      "selected": "XGBoost",
+      "n_train": 37335,
+      "n_test": 9316,
+      "models": [
+        {
+          "model": "Logistic Regression",
+          "cv_log_loss": 0.728077604636649,
+          "accuracy": 0.6804422498926578,
+          "macro_precision": 0.6480106714143007,
+          "macro_recall": 0.46818421652309516,
+          "macro_f1": 0.4772508829623434,
+          "roc_auc_ovr": 0.7554156125376443,
+          "log_loss": 0.7304044471711378,
+          "dropout_ece": 0.01334468753800763,
+          "recall_graduate": 0.8693590869183494,
+          "recall_dropout": 0.45728987993138936,
+          "recall_enrolled": 0.07790368271954674,
+          "alert_threshold": 0.315,
+          "alert_recall": 0.7108061749571184,
+          "alert_precision": 0.47370827617741196,
+          "alert_f1": 0.5685279187817259,
+          "dropout_auc": 0.7359333594691867,
+          "balanced_accuracy": 0.6464147702876771,
+          "balanced_macro_f1": 0.525231564583629,
+          "balanced_recall_graduate": 0.7288849868305531,
+          "balanced_recall_dropout": 0.5728987993138936,
+          "balanced_recall_enrolled": 0.2847025495750708,
+          "weights": [
+            1.4136890400607696,
+            2.2466345366335108,
+            6.099678334113575
+          ],
+          "selected": false
+        },
+        {
+          "model": "SVM",
+          "cv_log_loss": 0.7202721006314794,
+          "accuracy": 0.6905324173465006,
+          "macro_precision": 0.6614941736125198,
+          "macro_recall": 0.4660561920774114,
+          "macro_f1": 0.47343016233703156,
+          "roc_auc_ovr": 0.7714885616018816,
+          "log_loss": 0.71814735085571,
+          "dropout_ece": 0.030495648737887276,
+          "recall_graduate": 0.8997366110623354,
+          "recall_dropout": 0.4332761578044597,
+          "recall_enrolled": 0.06515580736543909,
+          "alert_threshold": 0.31,
+          "alert_recall": 0.7283018867924528,
+          "alert_precision": 0.4924611459058223,
+          "alert_f1": 0.5876003321339607,
+          "dropout_auc": 0.7584715938734916,
+          "balanced_accuracy": 0.6633748389866896,
+          "balanced_macro_f1": 0.5373164438090542,
+          "balanced_recall_graduate": 0.7683933274802458,
+          "balanced_recall_dropout": 0.544082332761578,
+          "balanced_recall_enrolled": 0.3087818696883853,
+          "weights": [
+            1.4136890400607696,
+            2.2466345366335108,
+            6.099678334113575
+          ],
+          "selected": false
+        },
+        {
+          "model": "Random Forest",
+          "cv_log_loss": 0.709678050633035,
+          "accuracy": 0.698905109489051,
+          "macro_precision": 0.7776988590294941,
+          "macro_recall": 0.46222412421945674,
+          "macro_f1": 0.4498868915445247,
+          "roc_auc_ovr": 0.7810801478701966,
+          "log_loss": 0.7054814965466943,
+          "dropout_ece": 0.03297963029217534,
+          "recall_graduate": 0.8892010535557506,
+          "recall_dropout": 0.49605488850771867,
+          "recall_enrolled": 0.00141643059490085,
+          "alert_threshold": 0.34,
+          "alert_recall": 0.7365351629502573,
+          "alert_precision": 0.5067264573991032,
+          "alert_f1": 0.6003914988814317,
+          "dropout_auc": 0.7723862293171924,
+          "balanced_accuracy": 0.6700300558179476,
+          "balanced_macro_f1": 0.5432556032580842,
+          "balanced_recall_graduate": 0.7441615452151009,
+          "balanced_recall_dropout": 0.6188679245283019,
+          "balanced_recall_enrolled": 0.28328611898017,
+          "weights": [
+            1.4136890400607696,
+            2.2466345366335108,
+            6.099678334113575
+          ],
+          "selected": false
+        },
+        {
+          "model": "XGBoost",
+          "cv_log_loss": 0.6811498403549194,
+          "accuracy": 0.7205882352941176,
+          "macro_precision": 0.6787947248754908,
+          "macro_recall": 0.5067777923674324,
+          "macro_f1": 0.5166540770051199,
+          "roc_auc_ovr": 0.7935699543220699,
+          "log_loss": 0.6769487261772156,
+          "dropout_ece": 0.018484121399658493,
+          "recall_graduate": 0.8858647936786654,
+          "recall_dropout": 0.5523156089193825,
+          "recall_enrolled": 0.0821529745042493,
+          "alert_threshold": 0.30500000000000005,
+          "alert_recall": 0.767409948542024,
+          "alert_precision": 0.5168669131238447,
+          "alert_f1": 0.6176998481292282,
+          "dropout_auc": 0.7911286374368498,
+          "balanced_accuracy": 0.6928939458995277,
+          "balanced_macro_f1": 0.5581399406859172,
+          "balanced_recall_graduate": 0.779982440737489,
+          "balanced_recall_dropout": 0.6246998284734134,
+          "balanced_recall_enrolled": 0.2719546742209632,
+          "weights": [
+            1.379158966808988,
+            2.120425271159069,
+            5.360602206332807
+          ],
+          "selected": true
+        }
+      ],
+      "confusion": [
+        [
+          4442,
+          1019,
+          234
+        ],
+        [
+          859,
+          1821,
+          235
+        ],
+        [
+          197,
+          317,
+          192
+        ]
+      ],
+      "fairness": [
+        {
+          "attribute": "sex",
+          "group": "Female",
+          "students": 4548,
+          "dropout_rate": 0.32036059806508355,
+          "recall": 0.7810569663692519,
+          "false_alarm_rate": 0.31866709802652865
+        },
+        {
+          "attribute": "sex",
+          "group": "Male",
+          "students": 4768,
+          "dropout_rate": 0.30578859060402686,
+          "recall": 0.7537722908093278,
+          "false_alarm_rate": 0.3341389728096677
+        },
+        {
+          "attribute": "race",
+          "group": "Asian",
+          "students": 436,
+          "dropout_rate": 0.268348623853211,
+          "recall": 0.6752136752136753,
+          "false_alarm_rate": 0.2476489028213166
+        },
+        {
+          "attribute": "race",
+          "group": "Black",
+          "students": 186,
+          "dropout_rate": 0.478494623655914,
+          "recall": 0.8202247191011236,
+          "false_alarm_rate": 0.4742268041237113
+        },
+        {
+          "attribute": "race",
+          "group": "Hispanic",
+          "students": 436,
+          "dropout_rate": 0.33256880733944955,
+          "recall": 0.8068965517241379,
+          "false_alarm_rate": 0.37800687285223367
+        },
+        {
+          "attribute": "race",
+          "group": "International",
+          "students": 696,
+          "dropout_rate": 0.20402298850574713,
+          "recall": 0.4014084507042254,
+          "false_alarm_rate": 0.12454873646209386
+        },
+        {
+          "attribute": "race",
+          "group": "Other/Unknown",
+          "students": 315,
+          "dropout_rate": 0.3492063492063492,
+          "recall": 0.8363636363636363,
+          "false_alarm_rate": 0.37073170731707317
+        },
+        {
+          "attribute": "race",
+          "group": "White",
+          "students": 7223,
+          "dropout_rate": 0.31911947944067565,
+          "recall": 0.7865509761388286,
+          "false_alarm_rate": 0.34648230988206585
+        }
+      ]
+    },
+    {
+      "semester": 4,
+      "selected": "XGBoost",
+      "n_train": 35506,
+      "n_test": 8845,
+      "models": [
+        {
+          "model": "Logistic Regression",
+          "cv_log_loss": 0.6903424141162141,
+          "accuracy": 0.702543810062182,
+          "macro_precision": 0.6405765154292369,
+          "macro_recall": 0.4843568178526189,
+          "macro_f1": 0.5053162877537268,
+          "roc_auc_ovr": 0.7782766537966338,
+          "log_loss": 0.6910892249564132,
+          "dropout_ece": 0.011429759045695917,
+          "recall_graduate": 0.8930651138168343,
+          "recall_dropout": 0.4249098918702443,
+          "recall_enrolled": 0.13509544787077826,
+          "alert_threshold": 0.31,
+          "alert_recall": 0.6988386063275931,
+          "alert_precision": 0.4593314030007897,
+          "alert_f1": 0.5543202033036849,
+          "dropout_auc": 0.7543495799243907,
+          "balanced_accuracy": 0.6723572639909553,
+          "balanced_macro_f1": 0.5497668439091425,
+          "balanced_recall_graduate": 0.7571907534850891,
+          "balanced_recall_dropout": 0.5758910692831398,
+          "balanced_recall_enrolled": 0.3201174743024963,
+          "weights": [
+            1.3098125928239146,
+            2.120458701271874,
+            4.674414991975431
+          ],
+          "selected": false
+        },
+        {
+          "model": "SVM",
+          "cv_log_loss": 0.6889832672466607,
+          "accuracy": 0.7052572074618428,
+          "macro_precision": 0.6803987539240873,
+          "macro_recall": 0.46373865213752063,
+          "macro_f1": 0.47900486245033114,
+          "roc_auc_ovr": 0.7910827920038942,
+          "log_loss": 0.6823372600011598,
+          "dropout_ece": 0.034534734194201305,
+          "recall_graduate": 0.9241221104640903,
+          "recall_dropout": 0.37605126151381657,
+          "recall_enrolled": 0.09104258443465492,
+          "alert_threshold": 0.30000000000000004,
+          "alert_recall": 0.7204645574689628,
+          "alert_precision": 0.4820471596998928,
+          "alert_f1": 0.5776208059078504,
+          "dropout_auc": 0.7754774538519947,
+          "balanced_accuracy": 0.6789146410401357,
+          "balanced_macro_f1": 0.5490794436952219,
+          "balanced_recall_graduate": 0.7917769542968061,
+          "balanced_recall_dropout": 0.5082098518221866,
+          "balanced_recall_enrolled": 0.3656387665198238,
+          "weights": [
+            1.3396044811486165,
+            2.257523621803154,
+            5.31542349482343
+          ],
+          "selected": false
+        },
+        {
+          "model": "Random Forest",
+          "cv_log_loss": 0.6756626659805869,
+          "accuracy": 0.7155455059355568,
+          "macro_precision": 0.7614891576874401,
+          "macro_recall": 0.4645891521799573,
+          "macro_f1": 0.46191472906567443,
+          "roc_auc_ovr": 0.8056246890521829,
+          "log_loss": 0.6650549051855651,
+          "dropout_ece": 0.04183495925271501,
+          "recall_graduate": 0.9121228163049232,
+          "recall_dropout": 0.4581497797356828,
+          "recall_enrolled": 0.023494860499265784,
+          "alert_threshold": 0.33,
+          "alert_recall": 0.7440929114937925,
+          "alert_precision": 0.5008086253369273,
+          "alert_f1": 0.5986789109070404,
+          "dropout_auc": 0.794380730096027,
+          "balanced_accuracy": 0.6992651215375919,
+          "balanced_macro_f1": 0.5689028113429854,
+          "balanced_recall_graduate": 0.7831304040938768,
+          "balanced_recall_dropout": 0.6127352823388066,
+          "balanced_recall_enrolled": 0.3186490455212922,
+          "weights": [
+            1.3098125928239146,
+            2.120458701271874,
+            4.674414991975431
+          ],
+          "selected": false
+        },
+        {
+          "model": "XGBoost",
+          "cv_log_loss": 0.640333354473114,
+          "accuracy": 0.7396269078575466,
+          "macro_precision": 0.6899302554203085,
+          "macro_recall": 0.5235876134120783,
+          "macro_f1": 0.545206801589797,
+          "roc_auc_ovr": 0.818629490975134,
+          "log_loss": 0.631279468536377,
+          "dropout_ece": 0.020464002499814893,
+          "recall_graduate": 0.9038291865184401,
+          "recall_dropout": 0.5318382058470165,
+          "recall_enrolled": 0.13509544787077826,
+          "alert_threshold": 0.30000000000000004,
+          "alert_recall": 0.7689227072486985,
+          "alert_precision": 0.5146073438756366,
+          "alert_f1": 0.6165703275529865,
+          "dropout_auc": 0.81349844135584,
+          "balanced_accuracy": 0.719615602035048,
+          "balanced_macro_f1": 0.5868414478852741,
+          "balanced_recall_graduate": 0.8044820892888653,
+          "balanced_recall_dropout": 0.6347617140568682,
+          "balanced_recall_enrolled": 0.3245227606461087,
+          "weights": [
+            1.3098125928239146,
+            2.120458701271874,
+            4.674414991975431
+          ],
+          "selected": true
+        }
+      ],
+      "confusion": [
+        [
+          4559,
+          895,
+          213
+        ],
+        [
+          717,
+          1585,
+          195
+        ],
+        [
+          189,
+          271,
+          221
+        ]
+      ],
+      "fairness": [
+        {
+          "attribute": "sex",
+          "group": "Female",
+          "students": 4345,
+          "dropout_rate": 0.2945914844649022,
+          "recall": 0.7765625,
+          "false_alarm_rate": 0.2786296900489396
+        },
+        {
+          "attribute": "sex",
+          "group": "Male",
+          "students": 4500,
+          "dropout_rate": 0.27044444444444443,
+          "recall": 0.7608874281018899,
+          "false_alarm_rate": 0.29150167529698445
+        },
+        {
+          "attribute": "race",
+          "group": "Asian",
+          "students": 409,
+          "dropout_rate": 0.22982885085574573,
+          "recall": 0.648936170212766,
+          "false_alarm_rate": 0.21587301587301588
+        },
+        {
+          "attribute": "race",
+          "group": "Black",
+          "students": 167,
+          "dropout_rate": 0.4251497005988024,
+          "recall": 0.7887323943661971,
+          "false_alarm_rate": 0.375
+        },
+        {
+          "attribute": "race",
+          "group": "Hispanic",
+          "students": 404,
+          "dropout_rate": 0.28217821782178215,
+          "recall": 0.8070175438596491,
+          "false_alarm_rate": 0.33793103448275863
+        },
+        {
+          "attribute": "race",
+          "group": "International",
+          "students": 658,
+          "dropout_rate": 0.16869300911854104,
+          "recall": 0.3783783783783784,
+          "false_alarm_rate": 0.08409506398537477
+        },
+        {
+          "attribute": "race",
+          "group": "Other/Unknown",
+          "students": 295,
+          "dropout_rate": 0.31186440677966104,
+          "recall": 0.8043478260869565,
+          "false_alarm_rate": 0.3054187192118227
+        },
+        {
+          "attribute": "race",
+          "group": "White",
+          "students": 6888,
+          "dropout_rate": 0.29152148664343785,
+          "recall": 0.7913346613545816,
+          "false_alarm_rate": 0.30635245901639346
+        }
+      ]
+    },
+    {
+      "semester": 5,
+      "selected": "XGBoost",
+      "n_train": 33054,
+      "n_test": 8234,
+      "models": [
+        {
+          "model": "Logistic Regression",
+          "cv_log_loss": 0.6343813065598131,
+          "accuracy": 0.7292931746417294,
+          "macro_precision": 0.6373698175852966,
+          "macro_recall": 0.5036369824067308,
+          "macro_f1": 0.531031505810541,
+          "roc_auc_ovr": 0.8083351919928251,
+          "log_loss": 0.6316308430642025,
+          "dropout_ece": 0.013233485007590574,
+          "recall_graduate": 0.9058611361587016,
+          "recall_dropout": 0.4219512195121951,
+          "recall_enrolled": 0.18309859154929578,
+          "alert_threshold": 0.315,
+          "alert_recall": 0.6980487804878048,
+          "alert_precision": 0.45500794912559617,
+          "alert_f1": 0.5509143407122233,
+          "dropout_auc": 0.7871308333070394,
+          "balanced_accuracy": 0.7047607481175613,
+          "balanced_macro_f1": 0.5670148716197234,
+          "balanced_recall_graduate": 0.8037871956717764,
+          "balanced_recall_dropout": 0.555609756097561,
+          "balanced_recall_enrolled": 0.323943661971831,
+          "weights": [
+            1.1993818469623398,
+            1.8501798786948924,
+            3.159640710409571
+          ],
+          "selected": false
+        },
+        {
+          "model": "SVM",
+          "cv_log_loss": 0.6314667035941004,
+          "accuracy": 0.7308719941705125,
+          "macro_precision": 0.6601463921643058,
+          "macro_recall": 0.4805829867541871,
+          "macro_f1": 0.5080206329685775,
+          "roc_auc_ovr": 0.8219353146024456,
+          "log_loss": 0.6221369814242139,
+          "dropout_ece": 0.03268328545148245,
+          "recall_graduate": 0.9368800721370604,
+          "recall_dropout": 0.3546341463414634,
+          "recall_enrolled": 0.15023474178403756,
+          "alert_threshold": 0.28500000000000003,
+          "alert_recall": 0.7336585365853658,
+          "alert_precision": 0.47206528562460764,
+          "alert_f1": 0.5744843391902216,
+          "dropout_auc": 0.8054622471839208,
+          "balanced_accuracy": 0.7009958707796939,
+          "balanced_macro_f1": 0.5756886389419016,
+          "balanced_recall_graduate": 0.7911632100991884,
+          "balanced_recall_dropout": 0.5326829268292683,
+          "balanced_recall_enrolled": 0.458528951486698,
+          "weights": [
+            1.3003183186583753,
+            2.4320679840625026,
+            5.2686445673668825
+          ],
+          "selected": false
+        },
+        {
+          "model": "Random Forest",
+          "cv_log_loss": 0.6179983850136356,
+          "accuracy": 0.7422880738401749,
+          "macro_precision": 0.6956835970357785,
+          "macro_recall": 0.48232488585061867,
+          "macro_f1": 0.4993246109372447,
+          "roc_auc_ovr": 0.8370355629716523,
+          "log_loss": 0.602449367994815,
+          "dropout_ece": 0.04308623389994355,
+          "recall_graduate": 0.9341749323715058,
+          "recall_dropout": 0.42829268292682926,
+          "recall_enrolled": 0.08450704225352113,
+          "alert_threshold": 0.33,
+          "alert_recall": 0.724390243902439,
+          "alert_precision": 0.49882431978501846,
+          "alert_f1": 0.5908096280087527,
+          "dropout_auc": 0.8281477771116651,
+          "balanced_accuracy": 0.7238280301190188,
+          "balanced_macro_f1": 0.5818244445449908,
+          "balanced_recall_graduate": 0.8165915238954012,
+          "balanced_recall_dropout": 0.5912195121951219,
+          "balanced_recall_enrolled": 0.3442879499217527,
+          "weights": [
+            1.2238565703707223,
+            1.9810908532651903,
+            3.5904840429984537
+          ],
+          "selected": false
+        },
+        {
+          "model": "XGBoost",
+          "cv_log_loss": 0.579082727432251,
+          "accuracy": 0.7632985183385961,
+          "macro_precision": 0.6785208564671024,
+          "macro_recall": 0.5432741159307689,
+          "macro_f1": 0.5719753815072595,
+          "roc_auc_ovr": 0.8495895047685126,
+          "log_loss": 0.5673350095748901,
+          "dropout_ece": 0.020615488875323426,
+          "recall_graduate": 0.9193868349864743,
+          "recall_dropout": 0.5195121951219512,
+          "recall_enrolled": 0.19092331768388107,
+          "alert_threshold": 0.30000000000000004,
+          "alert_recall": 0.7707317073170732,
+          "alert_precision": 0.5153294194390085,
+          "alert_f1": 0.617670054730258,
+          "dropout_auc": 0.8463531379168902,
+          "balanced_accuracy": 0.7411950449356327,
+          "balanced_macro_f1": 0.6023441072865947,
+          "balanced_recall_graduate": 0.8216411181244364,
+          "balanced_recall_dropout": 0.6409756097560976,
+          "balanced_recall_enrolled": 0.3646322378716745,
+          "weights": [
+            1.2488307277895778,
+            2.1212645397805745,
+            4.080076453172247
+          ],
+          "selected": true
+        }
+      ],
+      "confusion": [
+        [
+          4556,
+          777,
+          212
+        ],
+        [
+          536,
+          1314,
+          200
+        ],
+        [
+          179,
+          227,
+          233
+        ]
+      ],
+      "fairness": [
+        {
+          "attribute": "sex",
+          "group": "Female",
+          "students": 4050,
+          "dropout_rate": 0.2637037037037037,
+          "recall": 0.7893258426966292,
+          "false_alarm_rate": 0.23876592890677398
+        },
+        {
+          "attribute": "sex",
+          "group": "Male",
+          "students": 4184,
+          "dropout_rate": 0.2347036328871893,
+          "recall": 0.7505091649694501,
+          "false_alarm_rate": 0.24172392254840724
+        },
+        {
+          "attribute": "race",
+          "group": "Asian",
+          "students": 379,
+          "dropout_rate": 0.20052770448548812,
+          "recall": 0.6447368421052632,
+          "false_alarm_rate": 0.1782178217821782
+        },
+        {
+          "attribute": "race",
+          "group": "Black",
+          "students": 158,
+          "dropout_rate": 0.41139240506329117,
+          "recall": 0.7846153846153846,
+          "false_alarm_rate": 0.3333333333333333
+        },
+        {
+          "attribute": "race",
+          "group": "Hispanic",
+          "students": 374,
+          "dropout_rate": 0.24064171122994651,
+          "recall": 0.7444444444444445,
+          "false_alarm_rate": 0.27816901408450706
+        },
+        {
+          "attribute": "race",
+          "group": "International",
+          "students": 601,
+          "dropout_rate": 0.10815307820299501,
+          "recall": 0.36923076923076925,
+          "false_alarm_rate": 0.04291044776119403
+        },
+        {
+          "attribute": "race",
+          "group": "Other/Unknown",
+          "students": 274,
+          "dropout_rate": 0.26277372262773724,
+          "recall": 0.8194444444444444,
+          "false_alarm_rate": 0.24752475247524752
+        },
+        {
+          "attribute": "race",
+          "group": "White",
+          "students": 6426,
+          "dropout_rate": 0.2608154372860255,
+          "recall": 0.7905727923627685,
+          "false_alarm_rate": 0.26189473684210524
+        }
+      ]
+    },
+    {
+      "semester": 6,
+      "selected": "XGBoost",
+      "n_train": 29731,
+      "n_test": 7456,
+      "models": [
+        {
+          "model": "Logistic Regression",
+          "cv_log_loss": 0.6003846803749455,
+          "accuracy": 0.7365879828326181,
+          "macro_precision": 0.6539905215713322,
+          "macro_recall": 0.5428009912701918,
+          "macro_f1": 0.5750271140849551,
+          "roc_auc_ovr": 0.8290854209355736,
+          "log_loss": 0.6013140268322104,
+          "dropout_ece": 0.013721404434330044,
+          "recall_graduate": 0.8950923902245181,
+          "recall_dropout": 0.44687842278203727,
+          "recall_enrolled": 0.2864321608040201,
+          "alert_threshold": 0.31,
+          "alert_recall": 0.7267250821467689,
+          "alert_precision": 0.47443689667500893,
+          "alert_f1": 0.5740860912827168,
+          "dropout_auc": 0.8085424857835994,
+          "balanced_accuracy": 0.7070815450643777,
+          "balanced_macro_f1": 0.6016110569949817,
+          "balanced_recall_graduate": 0.7689250943771111,
+          "balanced_recall_dropout": 0.6150054764512596,
+          "balanced_recall_enrolled": 0.46733668341708545,
+          "weights": [
+            1.2713749040926692,
+            2.296053212108738,
+            4.566958057467939
+          ],
+          "selected": false
+        },
+        {
+          "model": "SVM",
+          "cv_log_loss": 0.6085396242803315,
+          "accuracy": 0.7406115879828327,
+          "macro_precision": 0.6727122043715928,
+          "macro_recall": 0.5135696972191054,
+          "macro_f1": 0.5491644859228793,
+          "roc_auc_ovr": 0.8353521015048763,
+          "log_loss": 0.6048951892956831,
+          "dropout_ece": 0.04051451094043791,
+          "recall_graduate": 0.9505265249354262,
+          "recall_dropout": 0.3138006571741512,
+          "recall_enrolled": 0.27638190954773867,
+          "alert_threshold": 0.28500000000000003,
+          "alert_recall": 0.7201533406352684,
+          "alert_precision": 0.48239178283198825,
+          "alert_f1": 0.577768014059754,
+          "dropout_auc": 0.8184413416624677,
+          "balanced_accuracy": 0.7288090128755365,
+          "balanced_macro_f1": 0.6013008513678176,
+          "balanced_recall_graduate": 0.8450228491953109,
+          "balanced_recall_dropout": 0.49342825848849947,
+          "balanced_recall_enrolled": 0.46901172529313234,
+          "weights": [
+            1.2215034430763407,
+            1.9990253001244467,
+            3.5455954869801305
+          ],
+          "selected": false
+        },
+        {
+          "model": "Random Forest",
+          "cv_log_loss": 0.5929013049977964,
+          "accuracy": 0.7571083690987125,
+          "macro_precision": 0.6987800606771679,
+          "macro_recall": 0.5217875337550999,
+          "macro_f1": 0.55478935885646,
+          "roc_auc_ovr": 0.8520226946297838,
+          "log_loss": 0.5798753887966274,
+          "dropout_ece": 0.04443982193415921,
+          "recall_graduate": 0.9376117623683687,
+          "recall_dropout": 0.4485213581599124,
+          "recall_enrolled": 0.17922948073701842,
+          "alert_threshold": 0.335,
+          "alert_recall": 0.7497261774370209,
+          "alert_precision": 0.5068493150684932,
+          "alert_f1": 0.6048155511376188,
+          "dropout_auc": 0.841169003480416,
+          "balanced_accuracy": 0.7518776824034334,
+          "balanced_macro_f1": 0.6231875591558271,
+          "balanced_recall_graduate": 0.8539638386648123,
+          "balanced_recall_dropout": 0.5821467688937568,
+          "balanced_recall_enrolled": 0.4103852596314908,
+          "weights": [
+            1.1503401730747058,
+            1.6239505605743731,
+            2.4253947331401005
+          ],
+          "selected": false
+        },
+        {
+          "model": "XGBoost",
+          "cv_log_loss": 0.5474874377250671,
+          "accuracy": 0.776824034334764,
+          "macro_precision": 0.7023591770188805,
+          "macro_recall": 0.5827930132569522,
+          "macro_f1": 0.6175422960651719,
+          "roc_auc_ovr": 0.866752340052075,
+          "log_loss": 0.5382762551307678,
+          "dropout_ece": 0.016418385167522226,
+          "recall_graduate": 0.9203258493939996,
+          "recall_dropout": 0.5416210295728368,
+          "recall_enrolled": 0.2864321608040201,
+          "alert_threshold": 0.29500000000000004,
+          "alert_recall": 0.7924424972617744,
+          "alert_precision": 0.5290676416819012,
+          "alert_f1": 0.6345099758824819,
+          "dropout_auc": 0.8608287825936395,
+          "balanced_accuracy": 0.7634120171673819,
+          "balanced_macro_f1": 0.6410810526215024,
+          "balanced_recall_graduate": 0.8444267832306775,
+          "balanced_recall_dropout": 0.6462212486308871,
+          "balanced_recall_enrolled": 0.4388609715242881,
+          "weights": [
+            1.1973061848548514,
+            1.865247478698969,
+            3.1240664818447055
+          ],
+          "selected": true
+        }
+      ],
+      "confusion": [
+        [
+          4250,
+          625,
+          158
+        ],
+        [
+          495,
+          1180,
+          151
+        ],
+        [
+          150,
+          185,
+          262
+        ]
+      ],
+      "fairness": [
+        {
+          "attribute": "sex",
+          "group": "Female",
+          "students": 3642,
+          "dropout_rate": 0.2666117517847337,
+          "recall": 0.8218331616889805,
+          "false_alarm_rate": 0.2332459752901535
+        },
+        {
+          "attribute": "sex",
+          "group": "Male",
+          "students": 3814,
+          "dropout_rate": 0.22417409543786052,
+          "recall": 0.7590643274853801,
+          "false_alarm_rate": 0.22473808719161878
+        },
+        {
+          "attribute": "race",
+          "group": "Asian",
+          "students": 341,
+          "dropout_rate": 0.19648093841642228,
+          "recall": 0.6716417910447762,
+          "false_alarm_rate": 0.15328467153284672
+        },
+        {
+          "attribute": "race",
+          "group": "Black",
+          "students": 145,
+          "dropout_rate": 0.41379310344827586,
+          "recall": 0.7666666666666667,
+          "false_alarm_rate": 0.36470588235294116
+        },
+        {
+          "attribute": "race",
+          "group": "Hispanic",
+          "students": 353,
+          "dropout_rate": 0.22946175637393768,
+          "recall": 0.7160493827160493,
+          "false_alarm_rate": 0.25735294117647056
+        },
+        {
+          "attribute": "race",
+          "group": "International",
+          "students": 533,
+          "dropout_rate": 0.08630393996247655,
+          "recall": 0.391304347826087,
+          "false_alarm_rate": 0.03696098562628337
+        },
+        {
+          "attribute": "race",
+          "group": "Other/Unknown",
+          "students": 253,
+          "dropout_rate": 0.25296442687747034,
+          "recall": 0.84375,
+          "false_alarm_rate": 0.20634920634920634
+        },
+        {
+          "attribute": "race",
+          "group": "White",
+          "students": 5812,
+          "dropout_rate": 0.2586028905712319,
+          "recall": 0.812375249500998,
+          "false_alarm_rate": 0.25203063355766997
+        }
+      ]
+    }
+  ],
+  "gpa": [
+    {
+      "after_semester": 1,
+      "mae": 0.381338918404886,
+      "mae_same_as_last": 0.4299574594380689,
+      "coverage_80": 0.8077760189948555,
+      "mean_width": 1.232061518129641
+    },
+    {
+      "after_semester": 2,
+      "mae": 0.38166823011993467,
+      "mae_same_as_last": 0.4397819045562514,
+      "coverage_80": 0.8064133016627079,
+      "mean_width": 1.2288698539351794
+    },
+    {
+      "after_semester": 3,
+      "mae": 0.35807565193918167,
+      "mae_same_as_last": 0.4228134591337956,
+      "coverage_80": 0.7945890644537911,
+      "mean_width": 1.1302498429359205
+    },
+    {
+      "after_semester": 4,
+      "mae": 0.34645461653574733,
+      "mae_same_as_last": 0.4074008057624221,
+      "coverage_80": 0.8007569283359786,
+      "mean_width": 1.1064939368953919
+    },
+    {
+      "after_semester": 5,
+      "mae": 0.3307704361347789,
+      "mae_same_as_last": 0.3900148367952522,
+      "coverage_80": 0.7951173455624494,
+      "mean_width": 1.0409543798342664
+    }
+  ],
+  "harder_tests": [
+    {
+      "test": "Train on intakes up to 2003, test on later intakes",
+      "after_semester": 2,
+      "n_train": 36618,
+      "n_test": 14148,
+      "accuracy": 0.6802374893977947,
+      "macro_precision": 0.6021486702031354,
+      "macro_recall": 0.45269719180681617,
+      "macro_f1": 0.451111931472952,
+      "roc_auc_ovr": 0.7340488953645795,
+      "log_loss": 0.7158154845237732,
+      "dropout_ece": 0.05849820400614808,
+      "recall_graduate": 0.8037221380653539,
+      "recall_dropout": 0.52224092329887,
+      "recall_enrolled": 0.0321285140562249
+    },
+    {
+      "test": "Train on other universities, test on university B",
+      "after_semester": 2,
+      "n_train": 28989,
+      "n_test": 21777,
+      "accuracy": 0.4935941589750654,
+      "macro_precision": 0.5372784584129906,
+      "macro_recall": 0.38355122061593955,
+      "macro_f1": 0.3450764665276407,
+      "roc_auc_ovr": 0.6176089113952421,
+      "log_loss": 0.9193756580352783,
+      "dropout_ece": 0.2649000162958316,
+      "recall_graduate": 0.47912988650693566,
+      "recall_dropout": 0.6324456190282578,
+      "recall_enrolled": 0.03907815631262525
+    },
+    {
+      "test": "Train on other universities, test on university C",
+      "after_semester": 2,
+      "n_train": 35318,
+      "n_test": 15448,
+      "accuracy": 0.4922320041429311,
+      "macro_precision": 0.5463687503649943,
+      "macro_recall": 0.38718507098515603,
+      "macro_f1": 0.3468821139658473,
+      "roc_auc_ovr": 0.6035096917140802,
+      "log_loss": 1.069158911705017,
+      "dropout_ece": 0.18564586788570248,
+      "recall_graduate": 0.8238691049085659,
+      "recall_dropout": 0.3157007649423052,
+      "recall_enrolled": 0.021985343104596936
+    },
+    {
+      "test": "Train on other universities, test on university J",
+      "after_semester": 2,
+      "n_train": 37225,
+      "n_test": 13541,
+      "accuracy": 0.5145114836422716,
+      "macro_precision": 0.4587112937392052,
+      "macro_recall": 0.37376889083878845,
+      "macro_f1": 0.34187695290625353,
+      "roc_auc_ovr": 0.572991236895184,
+      "log_loss": 1.009340524673462,
+      "dropout_ece": 0.16062951738536294,
+      "recall_graduate": 0.8359423919849718,
+      "recall_dropout": 0.2655086848635236,
+      "recall_enrolled": 0.019855595667870037
+    }
+  ],
+  "uci": [
+    {
+      "stage": "enrollment",
+      "accuracy": 0.6112994350282486,
+      "macro_precision": 0.5403925880116357,
+      "macro_recall": 0.5032281922083551,
+      "macro_f1": 0.49442557450736957,
+      "roc_auc_ovr": 0.7371792718321868,
+      "log_loss": 0.8665527105331421,
+      "dropout_ece": 0.022425265483937015,
+      "recall_graduate": 0.8099547511312217,
+      "recall_dropout": 0.573943661971831,
+      "recall_enrolled": 0.12578616352201258,
+      "confusion": [
+        [
+          358,
+          72,
+          12
+        ],
+        [
+          104,
+          163,
+          17
+        ],
+        [
+          77,
+          62,
+          20
+        ]
+      ]
+    },
+    {
+      "stage": "semester_1",
+      "accuracy": 0.7242937853107345,
+      "macro_precision": 0.6475796151853865,
+      "macro_recall": 0.6295709313795634,
+      "macro_f1": 0.6298196353569242,
+      "roc_auc_ovr": 0.8579555609968758,
+      "log_loss": 0.6453967690467834,
+      "dropout_ece": 0.03792653159990822,
+      "recall_graduate": 0.8710407239819005,
+      "recall_dropout": 0.7535211267605634,
+      "recall_enrolled": 0.2641509433962264,
+      "confusion": [
+        [
+          385,
+          31,
+          26
+        ],
+        [
+          44,
+          214,
+          26
+        ],
+        [
+          60,
+          57,
+          42
+        ]
+      ]
+    },
+    {
+      "stage": "semester_2",
+      "accuracy": 0.7627118644067796,
+      "macro_precision": 0.6934375636042471,
+      "macro_recall": 0.6781159986088783,
+      "macro_f1": 0.6815150142715289,
+      "roc_auc_ovr": 0.8806168311119404,
+      "log_loss": 0.5690361261367798,
+      "dropout_ece": 0.03530237013421489,
+      "recall_graduate": 0.8891402714932126,
+      "recall_dropout": 0.7992957746478874,
+      "recall_enrolled": 0.34591194968553457,
+      "confusion": [
+        [
+          393,
+          20,
+          29
+        ],
+        [
+          27,
+          227,
+          30
+        ],
+        [
+          59,
+          45,
+          55
+        ]
+      ]
+    }
+  ]
+}

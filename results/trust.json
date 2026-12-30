@@ -1,0 +1,20 @@
+{
+  "enrollment": {
+    "deletion_top": 0.2088540993535564,
+    "deletion_random": 0.06307880802554147,
+    "global_rank_correlation": 0.861764705882353,
+    "student_top3_overlap": 0.7941666666666666
+  },
+  "semester_1": {
+    "deletion_top": 0.2975624692066907,
+    "deletion_random": 0.0842755479194973,
+    "global_rank_correlation": 0.8456113934374806,
+    "student_top3_overlap": 0.7958333333333332
+  },
+  "semester_2": {
+    "deletion_top": 0.337303859668608,
+    "deletion_random": 0.057139999013030594,
+    "global_rank_correlation": 0.8833180238008664,
+    "student_top3_overlap": 0.7691666666666666
+  }
+}
